@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "bridge",
+    "title": "Esihulubeni Suspended Footbridge",
+    "tag": "Project management / 2026",
+    "image": "bridge.webp",
+    "summary": "An 82-meter pedestrian bridge in rural Eswatini, built with local communities and Engineers in Action.",
+    "stats": [
+      [
+        "82 m",
+        "Bridge span"
+      ],
+      [
+        "7",
+        "Students led"
+      ],
+      [
+        "2 months",
+        "On site"
+      ]
+    ],
+    "sections": [
+      [
+        "Planning",
+        "I developed the construction schedule, prepared the Bill of Quantities and cost estimates, coordinated material deliveries, and managed international travel and logistics."
+      ],
+      [
+        "On site",
+        "I led daily site meetings and nightly leadership meetings, supported team cohesion and well-being, and worked alongside the construction team. Our team carried out surveying, field calculations, cable tensioning and quality control."
+      ],
+      [
+        "Engineering challenges",
+        "Inconclusive DCP tests left the team without reliable soil data for much of the design phase. We used conservative assumptions while an independent engineering investigation was arranged. With no road to the site, we coordinated local equipment operators to establish access. Fuel shortages and delivery delays required frequent changes to our construction schedule."
+      ]
+    ],
+    "gallery": [
+      [
+        "bridge-work.webp",
+        "Installing the bridge deck"
+      ],
+      [
+        "bridge-plaque.webp",
+        "Installing the completion plaque"
+      ],
+      [
+        "bridge-community.webp",
+        "Community members crossing the bridge"
+      ],
+      [
+        "bridge-team.webp",
+        "Celebrating the completed bridge"
+      ]
+    ]
+  },
+  {
+    "slug": "reel",
+    "title": "Fly Fishing Reel",
+    "tag": "Mechanical design / 2026",
+    "image": "reel.png",
+    "summary": "A detailed SolidWorks reel assembly with an adjustable spring-based drag mechanism.",
+    "stats": [
+      [
+        "20+",
+        "Components"
+      ],
+      [
+        "2",
+        "Subassemblies"
+      ],
+      [
+        "CSWA",
+        "SOLIDWORKS certification"
+      ]
+    ],
+    "sections": [
+      [
+        "Design",
+        "I designed the reel for my CAD course at CU Boulder, creating individual parts, assemblies and engineering drawings. A hand screw on the rear of the reel adjusts the spring tension inside the frame, changing resistance to spool rotation."
+      ]
+    ],
+    "gallery": [
+      [
+        "frame.png",
+        "Exploded frame assembly"
+      ],
+      [
+        "spool.png",
+        "Exploded spool assembly"
+      ]
+    ]
+  },
+  {
+    "slug": "race",
+    "title": "Mud, Sweat & Gears",
+    "tag": "Leadership / 2022\u20132025",
+    "image": "race-road.webp",
+    "summary": "Founded and led a student team that built a 900-pound amphibious vehicle for the Baltimore Kinetic Sculpture Race.",
+    "stats": [
+      [
+        "900 lb",
+        "Vehicle weight"
+      ],
+      [
+        "1st",
+        "2025 race placement"
+      ]
+    ],
+    "sections": [
+      [
+        "Leadership",
+        "I founded and served as president of the Kinetic Sculpture Project at Mount Saint Joseph High School, leading the team, fundraising and coordinating resources. Our vehicle had to navigate pavement, water and mud under human power. We placed first in our inaugural race."
+      ]
+    ],
+    "gallery": [
+      [
+        "race-water.webp",
+        "Water crossing"
+      ],
+      [
+        "race-mud.webp",
+        "Mud course"
+      ]
+    ]
+  },
+  {
+    "slug": "recycler",
+    "title": "PLA Recycler",
+    "tag": "Sustainability / CU Boulder",
+    "image": "recycler.webp",
+    "summary": "A team-built crushing machine that prepares discarded 3D prints for recycling.",
+    "stats": [
+      [
+        "6",
+        "Team members"
+      ]
+    ],
+    "sections": [
+      [
+        "Project",
+        "Our GEEN 1400 team designed and built a machine to prepare large PLA prints for further grinding and reuse. The project combined CAD, programming and fabrication and received the Artimus Robotics Innovation in Motion Award."
+      ]
+    ],
+    "gallery": []
+  }
+]
