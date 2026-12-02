@@ -1,0 +1,8 @@
+# Hudson Reese portfolio
+Upload the contents of this folder to the root of your username.github.io repository. In Settings > Pages select main / (root). Keep index.html at the root. For local testing run `python -m http.server 8000` in this folder and visit http://localhost:8000. The CAD viewer uses Google's model-viewer CDN and requires internet access.
+
+## Maintenance
+Replace resume.pdf to update the résumé (check public contact details first). Edit index.html for homepage/about/availability and projects/*.html for project pages. styles.css controls shared design. projects.json is a reference copy of project content, not a live data source: update the corresponding HTML when changing it. Images and GLB models are in their own folders. To add a project, duplicate a project page and add a card to index.html, or give ChatGPT the latest repository ZIP. Commit changes to publish.
+
+## Publication review
+The supplied résumé was edited to remove the phone number and alternate email, replacing it with the requested contact address. Engineering drawing sheets and internal reports are not included pending publication permission. The press clipping is also excluded pending republication permission. Original STEP and SolidWorks files are excluded; the public GLB meshes can still be downloaded by visitors. Confirm permission to publish the models, photos and renderings before upload. CAD models were converted from the supplied STEP files; interactive browser rendering has not been tested in this environment. Component picking and animated explosions are not implemented; separate assembled/exploded configurations are available.
